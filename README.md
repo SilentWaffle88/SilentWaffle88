@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm SilentWaffle88 🏔️
 
-<!--
-**SilentWaffle88/SilentWaffle88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst. Learning by breaking.
 
-Here are some ideas to get you started:
+### These days
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring debugging
+- 📍 Around Sapporo, Japan
+- 🔨 Building a tool that scratches my own itch
+
+### Toolbox
+
+- Bash
+- Python
+- SQL
+- Elixir
+- HTML & CSS
+- Rust & WebAssembly
